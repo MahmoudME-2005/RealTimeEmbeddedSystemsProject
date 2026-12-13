@@ -1,0 +1,20 @@
+# IAR Embedded Workbench build outputs & local session files
+Debug/
+Release/
+settings/
+Backup*/
+*.dep
+*.o
+*.out
+*.pbi
+*.pbd
+*.browse
+*.linf
+*.xcl
+*.sim
+*.map
+*.hex
+*.bin
+
+# Host unit test executables
+*.exe
