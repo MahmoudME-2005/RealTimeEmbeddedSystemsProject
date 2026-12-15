@@ -18,3 +18,8 @@ Backup*/
 
 # Host unit test executables
 *.exe
+
+# IDE related project files
+*.ewp
+*.ewd
+*.dep
