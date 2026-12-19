@@ -5,7 +5,7 @@
 #include "board_pins.h"
 
 #ifndef RELAY_ACTIVE_LOW
-#define RELAY_ACTIVE_LOW 1U
+#define RELAY_ACTIVE_LOW 0U
 #endif
 
 void Relays_Init(void);

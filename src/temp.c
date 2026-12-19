@@ -55,11 +55,15 @@ void Temp_Init(int16_t default_limit_c)
     GPIO_PORTE_DEN_R   &= ~PIN_LM35_ADC_MASK;
     GPIO_PORTE_AMSEL_R |=  PIN_LM35_ADC_MASK;
 
-    /* 3. Configure ADC0 Sample Sequencer 3 for software-triggered AIN0 */
+    /* 3. Configure ADC0 clock (16 MHz PIOSC), sample rate (125 ksps), and SS3 */
+    ADC0_PC_R     =  ADC_PC_SR_125K;
+    ADC0_SSPRI_R  =  0x0123UL;
     ADC0_ACTSS_R  &= ~ADC_SS3_MASK;
     ADC0_EMUX_R   &= ~ADC_SS3_EMUX_MASK;
     ADC0_SSMUX3_R  =  LM35_ADC_CHANNEL;
     ADC0_SSCTL3_R  =  ADC_SSCTL3_IE0_END0;
+    ADC0_CTL_R    &= ~ADC_CTL_VREF_M;
+    ADC0_CC_R      =  ADC_CC_CS_PIOSC;
     ADC0_ISC_R     =  ADC_SS3_MASK;
     ADC0_ACTSS_R  |=  ADC_SS3_MASK;
 }
