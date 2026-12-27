@@ -1,3 +1,6 @@
+# Team 17 — Real Time Embedded Project
+Project Video: [https://drive.google.com/file/d/1S1CaM3bce4f6urLYQY7J88Ah5jnv7Ny5/view?usp=sharing]
+
 # CSE322 — Home Appliances Control Firmware (TM4C123GH6PM)
 
 Team firmware workspace for **TM4C123GH6PM** using **IAR Embedded Workbench for ARM**, **direct register access (`tm4c123gh6pm.h`)**, and a **16 MHz** system clock.
