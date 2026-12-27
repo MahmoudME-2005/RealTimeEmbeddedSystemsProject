@@ -1,12 +1,12 @@
-# Team 17 — Real Time Embedded Project
-Project Video: [https://drive.google.com/file/d/1S1CaM3bce4f6urLYQY7J88Ah5jnv7Ny5/view?usp=sharing]
-
-# CSE322 — Home Appliances Control Firmware (TM4C123GH6PM)
+# Team 17 — CSE322 Real Time Embedded Project — Home Appliances Control Firmware (TM4C123GH6PM)
 
 Team firmware workspace for **TM4C123GH6PM** using **IAR Embedded Workbench for ARM**, **direct register access (`tm4c123gh6pm.h`)**, and a **16 MHz** system clock.
 
 This README explains how **Members 1–4** plug their drivers into **Member 5's** core firmware and lists every hardware/register rule you must follow so all 5 modules integrate cleanly without bugs or merge conflicts.
 
+
+---
+Project Video: [https://drive.google.com/file/d/1S1CaM3bce4f6urLYQY7J88Ah5jnv7Ny5/view?usp=sharing]
 ---
 
 ## 1. Project Folder Structure & Ownership
